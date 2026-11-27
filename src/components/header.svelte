@@ -14,8 +14,16 @@
 		<li><a href="/contact">Contact</a></li>
 	</ul>
 	<div class="social-links">
-		<li class="social-icons"><a href="https://www.facebook.com/profile.php?id=61592223347176"><Icon src={FaBrandsFacebook} size=32 /></a></li>
-		<li class="social-icons"><a href="https://www.instagram.com/parkintimbercrafts/"><Icon src={FaBrandsInstagram} size=32	 /></a></li>
+		<li class="social-icons">
+			<a href="https://www.facebook.com/profile.php?id=61592223347176"
+				><Icon src={FaBrandsFacebook} size="32" /></a
+			>
+		</li>
+		<li class="social-icons">
+			<a href="https://www.instagram.com/parkintimbercrafts/"
+				><Icon src={FaBrandsInstagram} size="32" /></a
+			>
+		</li>
 		<li class="social-icons secret"><a href="/">Secret</a></li>
 	</div>
 </nav>
@@ -32,13 +40,11 @@
 		background: #f0f0f0;
 	}
 
-@media (max-width: 650px) {
-	
-		.links{
+	@media (max-width: 650px) {
+		.links {
 			padding: 0;
 		}
 	}
-
 
 	.logo img {
 		height: 5rem;
