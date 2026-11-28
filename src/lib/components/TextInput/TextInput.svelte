@@ -11,15 +11,7 @@
 	<label for={name}>
 		{label}
 
-		<input
-			{type}
-			class="input"
-			{name}
-			id={name}
-			{placeholder}
-			{value}
-			{required}
-		/>
+		<input {type} class="input" {name} id={name} {placeholder} {value} {required} />
 	</label>
 </div>
 

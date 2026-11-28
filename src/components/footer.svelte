@@ -8,7 +8,9 @@
 <footer>
 	<div class="main">
 		<div class="links">
-			<a href="mailto:parkintimbercrafts@protonmail.com"><Icon src={AiOutlineMail} color="white" size="32" /></a>
+			<a href="mailto:parkintimbercrafts@protonmail.com"
+				><Icon src={AiOutlineMail} color="white" size="32" /></a
+			>
 			<a href="https://www.facebook.com/profile.php?id=61592223347176">
 				<Icon src={FaBrandsFacebook} color="white" size="32" />
 			</a>
@@ -22,7 +24,7 @@
 
 <style>
 	footer {
-		background: #000;
+		background: #0f2f24;
 		color: white;
 		display: flex;
 		justify-content: center;

@@ -1,6 +1,6 @@
 <script>
 	import { Icon } from 'svelte-icons-pack';
-	import logo from '$lib/assets/PTClogo-nobg.png';
+	import logo from '#lib/assets/PTClogo-nobg.png';
 	import { FaBrandsEtsy, FaBrandsFacebook, FaBrandsInstagram } from 'svelte-icons-pack/fa';
 </script>
 
@@ -37,7 +37,7 @@
 		flex-direction: row;
 		justify-content: space-around;
 		align-items: center;
-		background: #f0f0f0;
+		background: #0f2f24;
 	}
 
 	@media (max-width: 650px) {
@@ -50,11 +50,14 @@
 		height: 5rem;
 		width: 5.5rem;
 		aspect-ratio: 1/1;
+		background: #d1c2a6;
+		border-radius: 50%;
 	}
 	.logo {
 		padding-top: 0.25rem;
 		text-decoration: none;
-		color: #000;
+		/* color: #fff;
+		background: fff; */
 	}
 	.links,
 	.social-links {
@@ -68,7 +71,7 @@
 	}
 
 	.links {
-		padding-top: 1rem;
+		padding-top: 0.5rem;
 	}
 
 	.links li,
@@ -79,7 +82,8 @@
 	.social-links a {
 		padding: 0rem 0.5rem;
 		text-decoration: none;
-		color: black;
+		color: #d1c2a6;
+		font-weight: bold;
 	}
 
 	.social-icons {
