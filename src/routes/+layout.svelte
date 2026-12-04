@@ -57,7 +57,7 @@
 
 		<nav id="main-nav" class="site-nav" class:open={menuOpen} aria-label="Main navigation">
 			<a href="/" aria-current={isCurrent('/') ? 'page' : undefined}>Home</a>
-			<a href="/work">Our Work</a>
+			<a href="/work" aria-current={isCurrent('/work') ? 'page' : undefined}>Our Work</a>
 			<a href="/about" aria-current={isCurrent('/about') ? 'page' : undefined}>About</a>
 			<a href="/contact" aria-current={isCurrent('/contact') ? 'page' : undefined}>Contact</a>
 		</nav>
