@@ -1,27 +1,3 @@
-<!-- Parkin Timber Crafts — Home page for SvelteKit
-     File: src/routes/+page.svelte
-     Updated 2026-11-27 — Home refined (small changes to the current site):
-     hero prices as three small stats, furniture cards without tag pills
-     or heavy borders (taller photos, quote as a text link), Smaller
-     Pieces as a simple price list instead of a card grid, Why cards
-     without white boxes, shorter closing CTA. Structure, palette,
-     prices, specs, and the ?piece= quote links are unchanged.
-     Palette: green #24311F, walnut #3D2A1A, tan #C9A86A,
-     cream #F7F1E5, stone #EDE6D6, body text #2B2B26
-     Fonts: Playfair Display (headings) + Source Sans 3 (body) — loaded in
-     +layout.svelte. Light cream theme only — no dark mode.
-
-     ASSETS — copy these into your SvelteKit project's static/ folder:
-       static/logo.png               <- parkin-timber-crafts-logo-current.png
-       static/hero-coffee-table.webp <- the hero image (coffee table in a living room)
-       static/side-table.webp        <- real side table photo, when you have one
-       static/nightstand.webp        <- real nightstand photo, when you have one
-     The coffee-table card reuses the hero image, so it is never blank.
-     Replace side-table.webp / nightstand.webp with real photos when you have them.
-
-     Header and footer live in src/routes/+layout.svelte —
-     this file only contains <main>…</main>.
--->
 <script>
 	// No server data needed — this is a static marketing page.
 	// The quote links pass the piece to /contact, e.g. /contact?piece=coffee-table
@@ -29,10 +5,10 @@
 </script>
 
 <svelte:head>
-	<title>Custom Farmhouse Coffee Tables | Parkin Timber Crafts — Elk River, MN</title>
+	<title>Custom Furniture | Parkin Timber Crafts — Elk River, MN</title>
 	<meta
 		name="description"
-		content="Custom farmhouse coffee tables, side tables, and nightstands handmade in Elk River, MN. Solid walnut, cherry, and oak. Coffee tables from $950. Built to order in 3–4 weeks."
+		content="Custom furniture,farmhouse, coffee tables, side tables, and nightstands handmade in Elk River, MN. Solid walnut, cherry, and oak. Coffee tables from $950. Built to order in 3–4 weeks."
 	/>
 </svelte:head>
 
@@ -58,95 +34,6 @@
 		</p>
 		<p class="intro-signature">
 			— Sean Parkin · <a href="/about">Read my full story on About &rarr;</a>
-		</p>
-	</section>
-
-	<!-- FURNITURE — id="furniture", left-aligned heading -->
-	<section class="section align-left" id="furniture">
-		<p class="eyebrow">The Furniture</p>
-		<h2>The Furniture</h2>
-		<hr class="rule" />
-
-		<div class="product-grid">
-			<article class="card">
-				<img
-					src="/hero-coffee-table.webp"
-					alt="Farmhouse coffee table, 48 by 24 inches, walnut top with breadboard ends"
-					width="800"
-					height="600"
-					loading="lazy"
-				/>
-				<div class="card-body">
-					<h3>Farmhouse Coffee Table</h3>
-					<p class="specs">
-						48&Prime; L &times; 24&Prime; W &times; 18&Prime; H · 1-3/4&Prime; thick top with
-						breadboard ends · Lower shelf · X-brace ends
-					</p>
-					<p>
-						Chunky top, square tapered legs, and a lower shelf — built to be the piece people ask
-						about.
-					</p>
-					<p class="price">From $950–$1,250</p>
-					<a class="quote-link" href="/contact?piece=coffee-table">
-						Get a Quote for a Coffee Table &rarr;
-					</a>
-				</div>
-			</article>
-
-			<article class="card">
-				<img
-					src="/side-table.webp"
-					alt="Farmhouse side table, 22 by 22 inches, matching the coffee table"
-					width="800"
-					height="600"
-					loading="lazy"
-				/>
-				<div class="card-body">
-					<h3>Farmhouse Side Table</h3>
-					<p class="specs">
-						22&Prime; L &times; 22&Prime; W &times; 24&Prime; H · 1-1/2&Prime; thick top · Lower
-						shelf · X-brace ends
-					</p>
-					<p>
-						Same farmhouse build as the coffee table, sized for the end of a sofa or beside a chair.
-						Best sold as a pair.
-					</p>
-					<p class="price">$450–$650 each · $900–$1,200 for a pair</p>
-					<a class="quote-link" href="/contact?piece=side-table">
-						Get a Quote for a Side Table &rarr;
-					</a>
-				</div>
-			</article>
-
-			<article class="card">
-				<img
-					src="/nightstand.webp"
-					alt="Farmhouse nightstand pair, 20 by 18 inches, with a drawer and open shelf"
-					width="800"
-					height="600"
-					loading="lazy"
-				/>
-				<div class="card-body">
-					<h3>Farmhouse Nightstand</h3>
-					<p class="specs">
-						20&Prime; W &times; 18&Prime; D &times; 26&Prime; H · One drawer + open shelf below ·
-						Same farmhouse base
-					</p>
-					<p>
-						Built as a pair, with a drawer that actually closes flush and a shelf for books,
-						glasses, and a phone charger.
-					</p>
-					<p class="price">$550–$700 each · $1,100–$1,400 for a pair</p>
-					<a class="quote-link" href="/contact?piece=nightstand">
-						Get a Quote for Nightstands &rarr;
-					</a>
-				</div>
-			</article>
-		</div>
-
-		<p class="finishes">
-			<strong>Finishes:</strong> Natural pine / white oak · Dark walnut top + distressed white base ·
-			All walnut (premium, +25–30%)
 		</p>
 	</section>
 
