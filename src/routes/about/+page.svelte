@@ -1,16 +1,3 @@
-<!-- Parkin Timber Crafts — About page for SvelteKit
-     File: src/routes/about/+page.svelte
-     Palette: green #24311F, walnut #3D2A1A, tan #C9A86A,
-     cream #F7F1E5, stone #EDE6D6, body text #2B2B26
-
-     ASSETS — in your project's static/ folder:
-       static/logo.png — parkin-timber-crafts-logo-current.png
-       static/sean-shop.webp — photo of Sean in the shop, when you have one
-       (the page works without it; the photo block shows a placeholder note)
-
-     Header and footer now live in src/routes/+layout.svelte —
-     this file only contains <main>…</main>.
--->
 <svelte:head>
 	<title>About Sean Parkin | Parkin Timber Crafts — Elk River, MN</title>
 	<meta
@@ -31,16 +18,6 @@
 
 	<!-- STORY -->
 	<section class="section story">
-		<div class="story-photo">
-			<img
-				src="/sean-shop.webp"
-				alt="Sean Parkin in his woodwork shop in Elk River, Minnesota"
-				width="800"
-				height="1000"
-				loading="lazy"
-			/>
-			<p class="photo-note">Photo: Sean in the shop — add your photo as static/sean-shop.webp</p>
-		</div>
 		<div class="story-copy">
 			<p>
 				Hey, I&rsquo;m Sean — I started making things because I wanted furniture that would last
@@ -145,10 +122,7 @@
 			<li>
 				<strong>Glue up the top</strong> — Planks are glued, clamped overnight, then flattened and sanded.
 			</li>
-			<li>
-				<strong>Build the base</strong> — Tapered legs, aprons, shelf, and X-braces, dry-fit and checked
-				square.
-			</li>
+
 			<li>
 				<strong>Finish</strong> — Sanded to 220, then 3 coats of satin poly or hardwax oil, with cure
 				time between coats.
@@ -274,21 +248,11 @@
 
 	.story {
 		display: grid;
-		grid-template-columns: 2fr 3fr;
+		grid-template-columns: 1fr;
 		gap: 2.5rem;
-		align-items: start;
 	}
-	.story-photo img {
-		width: 100%;
-		height: auto;
-		border-radius: 14px;
-		display: block;
-		background: var(--stone);
-		box-shadow: 0 4px 18px rgb(36 49 31 / 0.1);
-	}
-	.photo-note {
-		font-size: 0.9rem;
-		color: var(--walnut);
+	.story-copy p {
+		text-align: center;
 	}
 
 	.fact-grid,
@@ -327,7 +291,7 @@
 
 	.steps {
 		display: grid;
-		grid-template-columns: repeat(5, 1fr);
+		grid-template-columns: repeat(4, 1fr);
 		gap: 1rem;
 		list-style: none;
 		padding: 0;
